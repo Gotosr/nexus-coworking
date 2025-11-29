@@ -1,0 +1,29 @@
+
+:root {
+  --nexus-bg: #0D1B2A;        /* Ink Black */
+  --nexus-card: #1B263B;      /* Prussian Blue */
+  --nexus-btn: #415A77;       /* Dusk Blue */
+  --nexus-accent: #778DA9;    /* Lavender Grey */
+  --nexus-text: #E0E1DD;      /* Alabaster Grey */
+  
+  
+  --nexus-font: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--nexus-bg);
+  color: var(--nexus-text);
+  font-family: var(--nexus-font);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+h1, h2, h3 {
+  color: var(--nexus-text); 
+}
